@@ -1,0 +1,31 @@
+{
+	"mergeMethod": "squash",
+	"lockedPaths": [
+		".github/**",
+		"scripts/**",
+		".claude-plugin/**",
+		"package.json",
+		"package-lock.json",
+		"pnpm-lock.yaml",
+		"pnpm-workspace.yaml",
+		".npmrc",
+		"lefthook.yml",
+		"release-please-config.json",
+		".release-please-manifest.json",
+		"rc-plan.json",
+		"promote-plan.json"
+	],
+	"maxLines": 300,
+	"maxFiles": 15,
+	"sizeExempt": [
+		"*.test.*",
+		"*.spec.*",
+		"**/tests/**",
+		"**/test/**",
+		"**/__tests__/**",
+		"**/fixtures/**",
+		"*.md",
+		"docs/**"
+	],
+	"requiredChecks": ["CodeRabbit", "build-and-test"]
+}
