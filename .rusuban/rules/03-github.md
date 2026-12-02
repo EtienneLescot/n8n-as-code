@@ -7,5 +7,7 @@
 - **Approve a fork's CI only after reading the head's diff.** The diff must hold no secret, no network
   access, no install hook (`preinstall`, `postinstall`, `prepare`) and no doubtful dependency. Any
   change under `.github/` or `scripts/` goes to the owner on a card.
-- **Finishing a contributor's bug fix happens on their branch**, never in a competing PR, and their
-  name stays on their commits.
+- **Finishing a contributor's bug fix happens on their branch**, and their name stays on their
+  commits. If their fork refuses maintainer edits, ask them to allow them. Without an answer in three
+  days, carry their commits to a new PR from a fork whose Actions stay disabled, never from a branch
+  of this repo; keep their authorship, link the two PRs and say so on theirs.
